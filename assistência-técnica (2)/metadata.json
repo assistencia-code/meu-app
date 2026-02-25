@@ -1,0 +1,5 @@
+{
+  "name": "Assistência Técnica",
+  "description": "Uma aplicação inteligente para gerenciar casos de suporte, trocas e devoluções de móveis, utilizando IA para sugerir resoluções baseadas em histórico.",
+  "requestFramePermissions": []
+}
