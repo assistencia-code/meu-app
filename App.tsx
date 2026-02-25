@@ -1,6 +1,5 @@
 
 import React, { useState, useEffect, useRef } from 'react';
-import { Sidebar } from './components/Sidebar';
 import { AppView, KnowledgeCase, GeneralGuideline, OperationalProcedure, Manufacturer } from './types';
 import { KnowledgeBase } from './components/KnowledgeBase';
 import { ChatInterface } from './components/ChatInterface';
@@ -375,7 +374,6 @@ const App: React.FC = () => {
 
   return (
     <div className="flex h-screen bg-slate-50 font-sans text-slate-900">
-      <Sidebar currentView={currentView} onChangeView={setCurrentView} installApp={installPrompt ? handleInstallApp : undefined} />
       <main className="flex-1 overflow-hidden relative">
         <div className="h-full overflow-y-auto p-4 lg:p-8 scrollbar-hide print:p-0 print:overflow-visible">
            {renderContent()}
