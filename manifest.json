@@ -1,0 +1,24 @@
+{
+  "short_name": "Assistência AI",
+  "name": "Assistência Técnica Inteligente",
+  "description": "App de suporte para Assistência Técnica com IA e ferramentas integradas.",
+  "icons": [
+    {
+      "src": "./opcaozinho.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "./opcaozinho.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ],
+  "id": "/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#16a34a",
+  "background_color": "#f8fafc"
+}
